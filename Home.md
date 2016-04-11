@@ -1,1 +1,3 @@
-Spiral is an impure untyped functional language. It is not intended for serious use, in fact, there is no point in using the language unless you are the author, as the goal of the project is the absolutely selfish desire to learn stuff.
+Spiral is an impure untyped functional language. It is not intended for serious
+use. In fact, there is no point in using the language unless you are the author,
+as the goal of the project is the absolutely selfish desire to learn stuff.
