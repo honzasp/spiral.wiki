@@ -4,7 +4,7 @@ modules.
 - all identifiers from [[module std.core]]
 - `neg` from [[module std.math]]
 - `not` from [[module std.bool]]
-- `cons`, `cons?`, `car, `cdr`, `null` from [[module std.cons]]
+- `cons`, `cons?`, `car`, `cdr`, `null` from [[module std.cons]]
 - `tuple?`, `tuple-0` to `tuple-4`, `tuple-0? to `tuple-4?` and `get-0` to
   `get-3` from [[module std.tuple]].
 - `str-cat-0` to `str-cat-4` from [[module std.string]].
