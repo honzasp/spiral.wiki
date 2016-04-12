@@ -4,3 +4,7 @@ as the goal of the project is the absolutely selfish desire to learn stuff.
 
 [[Installation]] &mdash; [[Usage]] &mdash; [[Syntax]] &mdash; 
 [[Standard library]]
+
+    (program
+      (import std)
+      (println "goodbye, world!"))
