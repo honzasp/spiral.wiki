@@ -3,10 +3,10 @@ There are a few prerequisites needed to compile the compiler and the runtime.
 - [The Rust compiler](https://www.rust-lang.org) to compile the compiler. **You
   will need to install the nightly version, as the compiler requires unstable
   Rust features.**
-- [clang](http://clang.llvm.org/) to compile the runtime, and
-- [tup](http://gittup.org/tup/index.html) to orchestrate the build.
+- [Clang](http://clang.llvm.org/) to compile the runtime, and
+- [Tup](http://gittup.org/tup/index.html) to orchestrate the build.
 
-To build the Spiral compiler, please run
+To build the Spiral compiler, run
 
     cargo build
 
