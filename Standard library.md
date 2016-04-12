@@ -11,7 +11,7 @@ only the required functionality.
   from [[module std]].
 - [[module std.bool]] provides some operations on booleans.
 - [[module std.combinator]] exports frequently used functional combinators.
-std.math
+- [[module std.math]] defines numeric functions.
 
 ## Basic data structures
 
