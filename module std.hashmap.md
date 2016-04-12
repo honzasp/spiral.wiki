@@ -1,6 +1,7 @@
 Hashmaps (or hash tables) are mutable associative containers based on hashing.
 To create a hashmap, one needs to provide a hasher, which maps keys to integers.
-When two keys are equal, their hashes also must be equal.
+When two keys are equal, their hashes also must be equal. See [[module
+std.hash]] for some convenient hash functions.
 
 - `(hashmap-new hasher equal)` creates a new hashmap. `hasher` must be a
   function of one argument that maps keys to their hashes. `equal` must be a
