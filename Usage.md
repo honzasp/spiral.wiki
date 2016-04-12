@@ -40,3 +40,11 @@ To sum it up, you want to compile Spiral programs as:
 
 You can find the concise usage and reveal some secret flags by passing `--help`
 to the executable.
+
+**A note on the use of Valgrind:** When Spiral programs pass arguments to
+callers, they first write the arguments on the stack below the current stack
+frame and then adjust the stack pointer.  This is perfectly safe, but it makes
+Valgrind very unhappy, producing billions of errors about invalid writes (when
+the arguments are written below the stack pointer) and uninitialized values
+(when these arguments are subsequently used).  To fool valgrind, call it with
+`--undef-value-errors=no --workaround-gcc296-bugs=yes`.

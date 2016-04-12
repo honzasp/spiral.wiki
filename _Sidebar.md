@@ -23,3 +23,4 @@
   - [[std.io|module std.io]]
   - [[std.env|module std.env]]
   - [[std.test|module std.test]]
+- [[Papers]]
