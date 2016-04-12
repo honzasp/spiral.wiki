@@ -27,8 +27,7 @@ convenient Spiral interface.
 
 ## Advanced data structures
 
-Advanced structures are implemented in Spiral and implement higher-level
-abstractions.
+Advanced structures are written in Spiral and provide higher-level abstractions.
 
 - [[module std.hashmap]] defines mutable hash tables.
 - [[module std.hash]] exports hashing functions to be used in conjuction with
