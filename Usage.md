@@ -1,4 +1,4 @@
-After you have successfully [[installed|Installation]] Spiral, you find the
+After you have successfully [[installed|Installation]] Spiral, you can find the
 executable in `target/debug/spiral` (or `target/release/spiral`). You should
 have also received your copy of the standard library in the directory `stdlib/`.
 Spiral programs also need to be linked with the runtime library, so make sure
