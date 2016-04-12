@@ -3,8 +3,8 @@ ordering, the map requires a comparator. Comparator is a function that takes two
 keys and returns 0 when they are equal, a negative value when the first one is
 ordered before the second one and positive value when the first one is ordered
 after the first one. One example of such a function is `-` on numbers, which
-defines the usual ordering, or `str-cmp` from [[module std.str]], that defines
-lexicographic ordering.
+defines the usual ordering, or `str-cmp` from [[module std.string]], that
+defines lexicographic ordering.
 
 - `(map-new cmp)` creates a new map with comparator `cmp`.
 - `(map? m)` returns true if `m` is a map.

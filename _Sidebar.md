@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Installation]]
+- [[Usage]]
 - [[Syntax]]
 - [[Standard library]]
   - [[std|module std]]

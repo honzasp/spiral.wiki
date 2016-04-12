@@ -18,7 +18,7 @@ from the root directory. This command will place the Spiral compiler into
 
 inside the directory `rt`. The runtime is compiled as a static library
 `rt/build/runtime_debug.a` (slow, good for debugging) or
-`rt/build/runtime_fast.a` (fast, good for nothing).
+`rt/build/runtime_fast.a` (fast, impressive for family and friends).
 
 To run the tests of the language and the standard library, execute
 
