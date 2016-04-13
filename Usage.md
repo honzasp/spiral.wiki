@@ -6,7 +6,7 @@ there is the static library `rt/build/runtime_debug.a` or
 `rt/build/runtime_fast.a`.
 
 To compile a Spiral program, you will need to tell the compiler the path to the
-source file, a path where to find another Spiral modules (most notably the
+source file, paths where to find another Spiral modules (most notably the
 standard library) and a path to a runtime library. (These paths could have
 ,,reasonable defaults'', but I believe that these implicit dependencies are the
 root of all evil.)
@@ -26,10 +26,10 @@ the box. However, you can set your own commands by `--link-cmd <cmd>` and
 
 The compilation of a Spiral program is separated into multiple stages. By
 default, the compiler runs all the steps to obtain the executable, but you can
-pass the `-e` (or `--emit`) flag to reveal one of the intermediate forms (see
+pass the `-e` (or `--emit`) flag to inspect one of the intermediate forms (see
 `--help` for details). The output file is by default located alongside the input
 file with the extension determined by the requested type of output (no extension
-of executables). You can override the output file with `-o <file>` (or `--output
+for executables). You can override the output file with `-o <file>` (or `--output
 <file>`).
 
 To sum it up, you want to compile Spiral programs as:
@@ -39,7 +39,7 @@ To sum it up, you want to compile Spiral programs as:
 (possibly with `-o your_executable_with_funny_name`).
 
 You can find the concise usage and reveal some secret flags by passing `--help`
-to the executable.
+to the compiler.
 
 **A note on the use of Valgrind:** When Spiral programs pass arguments to
 callers, they first write the arguments on the stack below the current stack
