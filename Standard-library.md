@@ -36,6 +36,7 @@ Advanced structures are written in Spiral and provide higher-level abstractions.
 - [[module std.redmap]] is an alternative implementation of persistent maps.
 - [[module std.set]] implements persistent ordered sets.
 - [[module std.heap]] defines persistent heaps.
+- [[module std.arrayheap]] provides mutable heaps and in-place heapsort.
 
 ## Interfacing with the system
 

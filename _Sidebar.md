@@ -20,6 +20,7 @@
   - [[std.redmap|module std.redmap]]
   - [[std.set|module std.set]]
   - [[std.heap|module std.heap]]
+  - [[std.arrayheap|module std.arrayheap]]
   - [[std.io|module std.io]]
   - [[std.env|module std.env]]
   - [[std.test|module std.test]]

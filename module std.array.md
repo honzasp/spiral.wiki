@@ -4,6 +4,8 @@ access elements out of the valid range `[0, length)`. In particular, setting an
 element beyond the last element will not cause the array to resize.
 
 - `(array-new)` creates a new, empty array.
+- `(array-copy ary)` creates a new array with the elements copied from array
+  `ary`.
 - `(array-new-filled len value)` creates a new array with `len` elements
   consisting of `value`.
 - `(array? val)` returns true if `val` is an array.
@@ -17,5 +19,7 @@ element beyond the last element will not cause the array to resize.
   `ary`.
 - `(array-set! ary idx val)` sets the element at index `idx` of array `ary` to
   `val`.
+- `(array-swap! ary idx-1 idx-2)` swaps the elements at indices `idx-1` and
+  `idx-2`.
 - `(array-each ary callback)` will call callback with every element of `ary` in
   order by index. The iteration will stop if the `callback` returns false.
