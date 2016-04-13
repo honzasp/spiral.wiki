@@ -23,7 +23,7 @@ convenient Spiral interface.
 - [[module std.string]] defines an interface for working with immutable strings.
 - [[module std.tuple]] provides functions for working with tuples.
 - [[module std.ref]] defines mutable references.
-- [[module std.sym]] export functions for defining and manipulating symbols.
+- [[module std.sym]] exports functions for defining and manipulating symbols.
 
 ## Advanced data structures
 
