@@ -38,7 +38,7 @@ Advanced structures are written in Spiral and provide higher-level abstractions.
 - [[module std.heap]] defines persistent heaps.
 - [[module std.arrayheap]] provides mutable heaps and in-place heapsort.
 
-## Interfacing with the system
+## Input/output
 
 - [[module std.io]] provides a basic interface for accessing files (including the
   standard input and output streams).
