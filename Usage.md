@@ -8,7 +8,7 @@ there is the static library `rt/build/runtime_debug.a` or
 To compile a Spiral program, you will need to tell the compiler the path to the
 source file, paths where to find another Spiral modules (most notably the
 standard library) and a path to a runtime library. (These paths could have
-,,reasonable defaults'', but I believe that these implicit dependencies are the
+,,reasonable defaults'', but I believe that such implicit dependencies are the
 root of all evil.)
 
 When Spiral looks for modules, it walks through a list of directories. To add a
